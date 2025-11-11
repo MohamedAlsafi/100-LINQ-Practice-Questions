@@ -1,0 +1,39 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace _100_LINQ_Practice_Questions.Model
+{
+	public class Book
+	{
+		public int Id { get; set; }
+		public string Title { get; set; }
+		public string Author { get; set; }
+		public BookGenre Genre { get; set; }
+		public decimal Price { get; set; }
+		public int Pages { get; set; }
+		public bool IsAvailable { get; set; }
+		public DateTime PublicationDate { get; set; }
+		public double Rating { get; set; } // 0.0 - 5.0
+		public int CopiesInStock { get; set; }
+
+		public override string ToString()
+		{
+			return $"ID: {Id}, " +
+				   $"Title: {Title}, " +
+				   $"Author: {Author}, " +
+				   $"Genre: {Genre}, " +
+				   $"Price: {Price:C}, " +
+				   $"Pages: {Pages}, " +
+				   $"Available: {IsAvailable}, " +
+				   $"Published: {PublicationDate:yyyy-MM-dd}, " +
+				   $"Rating: {Rating}/5, " +
+				   $"Copies In Stock: {CopiesInStock}";
+		}
+
+	}
+
+
+}
